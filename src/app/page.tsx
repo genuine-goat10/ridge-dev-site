@@ -5,9 +5,11 @@ import {
   Clock,
   Code2,
   ExternalLink,
+  Globe,
   Layers,
   Mail,
   MapPin,
+  Mountain,
   Phone,
   ShieldCheck,
 } from "lucide-react";
@@ -16,43 +18,98 @@ import { COMPANY } from "@/config/company";
 export default function HomePage() {
   return (
     <div>
-      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white py-20 sm:py-28">
+      {/* HERO SECTION CON TARJETA CORPORATIVA A LA DERECHA */}
+      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 via-white to-white py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-6">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-xs">
-              <Building2 className="h-3.5 w-3.5 text-slate-900" />
-              Florida Registered Software & Digital Products Company
+          <div className="grid items-center gap-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-xs">
+                <Building2 className="h-3.5 w-3.5 text-slate-900" />
+                Florida Software & Digital Products Company
+              </div>
+
+              <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
+                {COMPANY.legalName}
+              </h1>
+
+              <p className="mt-4 text-lg leading-relaxed text-slate-600">
+                We design, build, and operate mobile applications, SaaS tools,
+                and digital lead-generation platforms engineered for field
+                professionals, contractors, and local businesses.
+              </p>
+
+              <div className="mt-7 flex flex-wrap items-center gap-4">
+                <Link
+                  href="#products"
+                  className="rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white shadow-xs transition hover:bg-slate-800"
+                >
+                  Explore Our Products
+                </Link>
+                <Link
+                  href="#contact"
+                  className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
+                >
+                  Developer & Business Contact
+                </Link>
+              </div>
             </div>
 
-            <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl">
-              {COMPANY.legalName}
-            </h1>
+            {/* CORPORATE SNAPSHOT CARD */}
+            <div className="lg:col-span-5">
+              <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                <div className="flex items-center justify-between border-b border-slate-100 pb-4">
+                  <div className="flex items-center gap-2.5">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-900 text-white">
+                      <Mountain className="h-5 w-5" />
+                    </div>
+                    <div>
+                      <p className="text-sm font-bold text-slate-900">
+                        {COMPANY.legalName}
+                      </p>
+                      <p className="text-xs text-slate-500">
+                        Corporate Profile
+                      </p>
+                    </div>
+                  </div>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-700">
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-600" />
+                    Active
+                  </span>
+                </div>
 
-            <p className="mt-5 text-lg leading-relaxed text-slate-600 sm:text-xl">
-              We design, build, and operate mobile applications, SaaS tools, and
-              digital lead-generation platforms engineered for field
-              professionals, contractors, and local businesses.
-            </p>
-
-            <div className="mt-8 flex flex-wrap items-center gap-4">
-              <Link
-                href="#products"
-                className="rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white shadow-xs transition hover:bg-slate-800"
-              >
-                Explore Our Products
-              </Link>
-              <Link
-                href="#contact"
-                className="rounded-lg border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-800 transition hover:bg-slate-50"
-              >
-                Developer & Business Contact
-              </Link>
+                <dl className="mt-4 space-y-3 text-sm">
+                  <div className="flex justify-between gap-4">
+                    <dt className="text-slate-500">Jurisdiction</dt>
+                    <dd className="font-medium text-slate-900">Florida, USA</dd>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <dt className="text-slate-500">Primary Focus</dt>
+                    <dd className="font-medium text-slate-900">
+                      Mobile Apps & SaaS
+                    </dd>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <dt className="text-slate-500">Operating Brands</dt>
+                    <dd className="font-medium text-slate-900">
+                      ApexBid™ · LeadRadar™
+                    </dd>
+                  </div>
+                  <div className="flex justify-between gap-4">
+                    <dt className="text-slate-500">Support Languages</dt>
+                    <dd className="inline-flex items-center gap-1 font-medium text-slate-900">
+                      <Globe className="h-3.5 w-3.5 text-slate-500" />
+                      English & Español
+                    </dd>
+                  </div>
+                </dl>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="products" className="py-20">
+      {/* PRODUCTS & PLATFORMS */}
+      <section id="products" className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6">
           <div className="max-w-2xl">
             <p className="text-sm font-semibold uppercase tracking-wider text-slate-500">
@@ -67,7 +124,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-8 md:grid-cols-2">
+          <div className="mt-10 grid gap-8 md:grid-cols-2">
             {COMPANY.products.map((product) => (
               <div
                 key={product.name}
@@ -114,9 +171,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ABOUT / CAPABILITIES */}
       <section
         id="about"
-        className="border-y border-slate-200 bg-slate-50 py-20"
+        className="border-y border-slate-200 bg-slate-50 py-16 sm:py-20"
       >
         <div className="mx-auto max-w-6xl px-6">
           <div className="grid gap-12 lg:grid-cols-2 lg:items-center">
@@ -190,7 +248,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section id="contact" className="py-20">
+      {/* CONTACT & DEVELOPER SUPPORT */}
+      <section id="contact" className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-6">
           <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs sm:p-12">
             <div className="grid gap-10 lg:grid-cols-2">
