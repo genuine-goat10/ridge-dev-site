@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function ApexBidPrivacyPage() {
   return (
-    <div className="bg-white py-14 sm:py-20">
+    <div className="bg-white py-8 sm:py-12">
       <div className="mx-auto max-w-3xl px-6">
         <Link
           href="/"
@@ -41,7 +41,7 @@ export default function ApexBidPrivacyPage() {
           </p>
         </div>
 
-        <div className="mt-8 space-y-8 text-base leading-relaxed text-slate-700">
+        <div className="mt-8 space-y-5 text-base leading-relaxed text-slate-700">
           <section>
             <h2 className="text-xl font-bold text-slate-900">
               1. Local-First Data Storage

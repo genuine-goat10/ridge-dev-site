@@ -16,7 +16,7 @@ import { COMPANY } from "@/config/company";
 export default function HomePage() {
   return (
     <div>
-      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white py-20 sm:py-28">
+      <section className="border-b border-slate-200 bg-gradient-to-b from-slate-50 to-white py-10 sm:py-14">
         <div className="mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 shadow-xs">
@@ -67,7 +67,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-8 md:grid-cols-2">
+          <div className="mt-7 grid gap-5 md:grid-cols-2">
             {COMPANY.products.map((product) => (
               <div
                 key={product.name}

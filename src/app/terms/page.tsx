@@ -6,7 +6,7 @@ export const metadata = {
 
 export default function TermsOfServicePage() {
   return (
-    <div className="mx-auto max-w-3xl px-6 py-16">
+    <div className="mx-auto max-w-3xl px-6 py-10">
       <h1 className="text-3xl font-bold tracking-tight text-slate-900">
         Terms of Service
       </h1>
